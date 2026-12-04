@@ -27,6 +27,7 @@ Consolidates portfolio health into an executive scorecard featuring custom DAX K
 
 
 ## Dataset Details
+
 * **Scope & Scale:** 3,000+ banking client records spanning customer onboarding years from **1995 onwards**
 * **Financial Metrics:** Total Loans, Bank Loans, Business Lending, Credit Card Balances, Total Deposits, Bank Deposits, Checking Accounts, Savings Accounts, and Estimated Income
 * **Client & Risk Attributes:** Gender, Nationality (`European`, `Asian`, `American`, `Australian`, `African`), Occupation, Income Bands (`Low`, `Average`, `High`), Business Relationship Category (`Private`, `Retail`, `Commercial`, `Institutional`), Loyalty Tier (`Jade`, `Silver`, `Gold`, `Platinum`), Properties Owned, Institutional Advisor, and Risk Score
